@@ -1,11 +1,11 @@
 plugins {
     kotlin("jvm") version "2.1.21"
-    id("com.isycat.maven-central-publisher") version "0.0.2" apply false
+    id("com.isycat.maven-central-publisher") version "1.0.0" apply false
 }
 
 allprojects {
     group = "com.isycat"
-    version = "1.1.0"
+    version = properties["version"] ?: "0.0.1"
 
     repositories {
         mavenCentral()

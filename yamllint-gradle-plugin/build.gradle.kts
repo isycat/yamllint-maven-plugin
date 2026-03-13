@@ -13,7 +13,7 @@ mavenCentralPublishing {
     developerId = "isycat"
     license {
         name = "Apache-2.0"
-        url = "https://github.com/isycat/yamllint-maven-plugin"
+        url = "https://github.com/isycat/yamllint-maven-plugin/blob/main/yamllint-maven-plugin/LICENSE"
     }
 }
 
@@ -35,9 +35,4 @@ gradlePlugin {
             implementationClass = "com.isycat.yamllintplugin.YamlLintGradlePlugin"
         }
     }
-}
-
-tasks.withType<org.gradle.api.publish.maven.tasks.PublishToMavenRepository>().configureEach {
-    val signingTasks = tasks.withType<org.gradle.plugins.signing.Sign>()
-    dependsOn(signingTasks)
 }
